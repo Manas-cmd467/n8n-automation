@@ -146,11 +146,6 @@ This portfolio showcases a comprehensive collection of sophisticated n8n automat
 - Custom automation solutions
 - System architecture design
 
-## 📫 Contact
-
-- **LinkedIn:** [Tanveer Hussain](https://www.linkedin.com/in/tanveer-hussain-277119196/)
-- **Upwork:** [Profile](https://www.upwork.com/freelancers/~01a14d825a9bd8689d)
-- **Email:** [agapaitanveermou@gmail.com](mailto:agapaitanveermou@gmail.com)
 
 ## 🔒 License
 
